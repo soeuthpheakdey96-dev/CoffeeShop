@@ -52,6 +52,15 @@
           "request": {
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fullName\": \"string\",\r\n  \"phone\": \"string\",\r\n  \"email\": \"user@example.com\",\r\n  \"dateOfBirth\": \"2026-12-09T03:20:38.955Z\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/Customers",
               "host": [
@@ -66,10 +75,19 @@
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "updateCustomer",
           "request": {
             "method": "PUT",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"fullName\": \"string\",\r\n  \"phone\": \"string\",\r\n  \"email\": \"user@example.com\",\r\n  \"dateOfBirth\": \"2026-12-09T03:21:19.611Z\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/Customers/1",
               "host": [
@@ -109,7 +127,7 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/api/Customers/phone/",
+              "raw": "{{baseUrl}}/api/Customers/phone/0977437594",
               "host": [
                 "{{baseUrl}}"
               ],
@@ -117,19 +135,19 @@
                 "api",
                 "Customers",
                 "phone",
-                ""
+                "0977437594"
               ]
             }
           },
           "response": []
         },
         {
-          "name": "New Request",
+          "name": "CoutCustomer",
           "request": {
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/api/Customers/top",
+              "raw": "{{baseUrl}}/api/Customers/top?count=1",
               "host": [
                 "{{baseUrl}}"
               ],
@@ -137,6 +155,12 @@
                 "api",
                 "Customers",
                 "top"
+              ],
+              "query": [
+                {
+                  "key": "count",
+                  "value": "1"
+                }
               ]
             }
           },
@@ -147,6 +171,15 @@
           "request": {
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"amountSpent\": 100000\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/Customers/1/add-points",
               "host": [
@@ -167,6 +200,15 @@
           "request": {
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"points\": 2147483647\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/Customers/1/redeem",
               "host": [
@@ -210,6 +252,15 @@
           "request": {
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"string\",\r\n  \"category\": \"Coffee\",\r\n  \"size\": \"S\",\r\n  \"price\": 20,\r\n  \"isAvailable\": true,\r\n  \"description\": \"string\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/Products",
               "host": [
@@ -247,6 +298,15 @@
           "request": {
             "method": "PUT",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"string\",\r\n  \"category\": \"string\",\r\n  \"size\": \"string\",\r\n  \"price\": 0,\r\n  \"available\": true,\r\n  \"description\": \"string\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/Products/1",
               "host": [
@@ -305,8 +365,17 @@
           "request": {
             "method": "GET",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "{{baseUrl}}/api/Products/price?min=1&max=10",
+              "raw": "{{baseUrl}}/api/Products/price?min=2&max=25",
               "host": [
                 "{{baseUrl}}"
               ],
@@ -318,11 +387,11 @@
               "query": [
                 {
                   "key": "min",
-                  "value": "1"
+                  "value": "2"
                 },
                 {
                   "key": "max",
-                  "value": "10"
+                  "value": "25"
                 }
               ]
             }
@@ -350,6 +419,15 @@
           "request": {
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"companyName\": \"string\",\r\n  \"contactPerson\": \"string\",\r\n  \"phone\": \"string\",\r\n  \"supplyType\": \"Packaging\",\r\n  \"address\": \"string\",\r\n  \"isActive\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/suppliers",
               "host": [
@@ -387,6 +465,15 @@
           "request": {
             "method": "PUT",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"companyName\": \"string\",\r\n  \"contactPerson\": \"string\",\r\n  \"phone\": \"string\",\r\n  \"supplyType\": \"Milk\",\r\n  \"address\": \"string\",\r\n  \"isActive\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
               "raw": "{{baseUrl}}/api/suppliers/1",
               "host": [
@@ -479,240 +566,6 @@
           "response": []
         }
       ]
-    },
-    {
-      "name": "create-axon",
-      "request": {
-        "method": "POST",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "{\r\n  \"name\": \"Selena\",\r\n  \"code\": \"CUST003\",\r\n  \"email\": \"hyabu.doe@example.com\",\r\n  \"phoneNumber\": \"123456789\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
-        },
-        "url": {
-          "raw": "http://localhost:8090/Axon/customer/create",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8090",
-          "path": [
-            "Axon",
-            "customer",
-            "create"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "get-all-axon",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "http://localhost:8090/Axon/customer/getAll",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8090",
-          "path": [
-            "Axon",
-            "customer",
-            "getAll"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "get-id",
-      "protocolProfileBehavior": {
-        "disableBodyPruning": true
-      },
-      "request": {
-        "method": "GET",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "",
-          "options": {
-            "raw": {
-              "language": "text"
-            }
-          }
-        },
-        "url": {
-          "raw": "http://localhost:8080/customer/get/6aa28392-d927-4a86-b217-58606baea807",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8080",
-          "path": [
-            "customer",
-            "get",
-            "6aa28392-d927-4a86-b217-58606baea807"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "update-customer",
-      "request": {
-        "method": "PUT",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "{\r\n  \"name\": \"Kakura\",\r\n  \"code\": \"CUST002\",\r\n  \"email\": \"hyabu.doe@example.com\",\r\n  \"phoneNumber\": \"123456789\",\r\n  \"status\": \"ACTIVE\"\r\n}\r\n",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
-        },
-        "url": {
-          "raw": "http://localhost:8080/customer/updateCustomer/6aa28392-d927-4a86-b217-58606baea807",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8080",
-          "path": [
-            "customer",
-            "updateCustomer",
-            "6aa28392-d927-4a86-b217-58606baea807"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "register",
-      "request": {
-        "method": "POST",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "{\r\n  \"username\": \"user\",\r\n  \"email\":\"user@gmail.com\",\r\n  \"password\": \"user123\"\r\n}\r\n",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
-        },
-        "url": {
-          "raw": "http://localhost:8080/auth/RegisterUser",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8080",
-          "path": [
-            "auth",
-            "RegisterUser"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "login-admin",
-      "request": {
-        "method": "POST",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "{\r\n  \"username\": \"admin\",\r\n  \"password\": \"admin123\"\r\n}\r\n",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
-        },
-        "url": {
-          "raw": "http://localhost:8080/auth/login",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8080",
-          "path": [
-            "auth",
-            "login"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "New Request",
-      "request": {
-        "method": "POST",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "{\r\n  \"username\": \"admin\",\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"admin123\"\r\n}\r\n",
-          "options": {
-            "raw": {
-              "language": "json"
-            }
-          }
-        },
-        "url": {
-          "raw": "http://localhost:8080/auth/RegisterAdmin",
-          "protocol": "http",
-          "host": [
-            "localhost"
-          ],
-          "port": "8080",
-          "path": [
-            "auth",
-            "RegisterAdmin"
-          ]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "New Request",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": ""
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "get-all-user",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": ""
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "New Request",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": ""
-        }
-      },
-      "response": []
     }
   ]
 }
